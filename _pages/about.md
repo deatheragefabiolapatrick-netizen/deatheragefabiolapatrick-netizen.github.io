@@ -54,7 +54,7 @@ My research focuses on the **design and optimization of ambient intelligence sys
 
 ### 4DselfFORMING Workshop — *March 2026*
 
-**4D Pneumatic Design and Fabrication:** Successfully reproduced Inflatable Kirigami Crawlers through pneumatic design and fabrication.
+**4D Pneumatic Design and Fabrication:** Successfully reproduced *Inflatable Kirigami Crawlers* through pneumatic design and fabrication.
 
 ## Research Training
 
