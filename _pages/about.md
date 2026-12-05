@@ -17,7 +17,7 @@ redirect_from:
 
 Email: [fengyh2025@shanghaitech.edu.cn](mailto:fengyh2025@shanghaitech.edu.cn)
 
-I am a master's student at [ShanghaiTech University](https://www.shanghaitech.edu.cn/), working in the [Mechatronics and Energy Transformation Laboratory (METAL)](https://metal.shanghaitech.edu.cn/).
+I am a master's student at [ShanghaiTech University](https://www.shanghaitech.edu.cn/), working in the [Mechatronics and Energy Transformation Laboratory (METAL)](https://metal.shanghaitech.edu.cn/) under the supervision of Prof. Junrui Liang.
 
 My research focuses on the **design and optimization of ambient intelligence systems**. Specifically, I explore energy harvester design, hardware–software co-optimization for battery-free IoT and sensing systems, and intelligent processing of heterogeneous data, aiming to bridge the physical and digital worlds and enable ubiquitous intelligence.
 
