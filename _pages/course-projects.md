@@ -11,4 +11,4 @@ author_profile: true
 
 **Yaohua Feng** and Junrui Liang
 
-VEH 2026 Poster.
+The 7th International Conference on Vibration and Energy Harvesting Applications (VEH 2026), Poster.
