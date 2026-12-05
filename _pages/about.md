@@ -29,15 +29,15 @@ My research focuses on the **design and optimization of ambient intelligence sys
 
 - **System-level design of battery-free IoT devices powered by quasi-static toggling**  
   **Yaohua Feng**, Jintao Meng, Jiaqi Yao, Bao Zhao, and Junrui Liang.  
-  *PowerMEMS+ 2026* (Accepted). [Lab publication list](https://metal.shanghaitech.edu.cn/publication.htm)
+  *The 25th International Conference on Micro and Miniature Power Systems, Self-Powered Sensors and Energy Autonomous Devices (PowerMEMS+ 2026)*, Shaoxing, China, December 6–9, 2026 (Accepted). [Lab publication list](https://metal.shanghaitech.edu.cn/publication.htm)
 
 - **Continuous-beam model of a single-beam quasi-static-toggling electromagnetic energy harvester**  
   Jiaqi Yao, **Yaohua Feng**, and Junrui Liang.  
-  *PowerMEMS+ 2026* (Accepted). [Lab publication list](https://metal.shanghaitech.edu.cn/publication.htm)
+  *The 25th International Conference on Micro and Miniature Power Systems, Self-Powered Sensors and Energy Autonomous Devices (PowerMEMS+ 2026)*, Shaoxing, China, December 6–9, 2026 (Accepted). [Lab publication list](https://metal.shanghaitech.edu.cn/publication.htm)
 
 - **An energy harvesting floor tile with displacement amplification and mechanical energy storage mechanisms**  
   **Yaohua Feng** and Junrui Liang.  
-  *SPIE SS/NDE 2026*. [PDF](https://metal.shanghaitech.edu.cn/publication/C87.pdf) · [Lab publication list](https://metal.shanghaitech.edu.cn/publication.htm)
+  *Proc. SPIE 13946, Active and Passive Smart Structures and Integrated Systems XIX (SPIE SS/NDE 2026)*, Vancouver, B.C., Canada, March 16–18, 2026. [PDF](https://metal.shanghaitech.edu.cn/publication/C87.pdf) · [Lab publication list](https://metal.shanghaitech.edu.cn/publication.htm)
 
 [View all publications]({{ '/publications/' | relative_url }})
 
@@ -46,7 +46,7 @@ My research focuses on the **design and optimization of ambient intelligence sys
 ### EE291E — Low-Power Internet of Things
 
 **A Battery-free Thermoelectric Tag for Information Encoder and Temperature Difference Estimation via Intermittent Optical Blinking**  
-**Yaohua Feng** and Junrui Liang. *VEH 2026 Poster.*
+**Yaohua Feng** and Junrui Liang. *The 7th International Conference on Vibration and Energy Harvesting Applications (VEH 2026), Poster.*
 
 [Poster / project page]({{ '/course-projects/' | relative_url }})
 
