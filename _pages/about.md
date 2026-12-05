@@ -1,30 +1,17 @@
 ---
 permalink: /
-title: "About"
+title: "Yaohua Feng"
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-My research interests lie at the intersection of energy harvesting, mechanical design, embedded systems, and battery-free Internet of Things.
+Email: [fengyh2025@shanghaitech.edu.cn](mailto:fengyh2025@shanghaitech.edu.cn)
 
-## Research Interests
+I am a master's student at [ShanghaiTech University](https://www.shanghaitech.edu.cn/), working in the [Mechatronics and Energy Transformation Laboratory (METAL)](https://metal.shanghaitech.edu.cn/).
 
-- Motion-driven electromagnetic energy harvesting
-- Energy management and intermittent sensing
-- Battery-free wireless sensing and localization
-
-## Selected Research Directions
-
-### Motion-driven energy harvesting
-Mechanical energy conversion and power management for sustainable sensing systems.
-
-### Battery-free IoT
-Energy-aware sensing, wireless communication, and system-level design.
-
-### Sustainable localization
-Low-power positioning and analysis of spatial activity.
+My research focuses on the **design and optimization of ambient intelligence systems**. Specifically, I explore energy harvester design, hardware–software co-optimization for battery-free IoT and sensing systems, and intelligent processing of heterogeneous data, aiming to bridge the physical and digital worlds and enable ubiquitous intelligence.
 
 ## Publications
 
