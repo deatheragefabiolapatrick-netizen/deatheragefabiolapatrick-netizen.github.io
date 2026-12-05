@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title: "Research Portfolio"
+title: "Yaohua Feng"
 title_separator          : "-"
-name: &name "Research Portfolio"
-description: &description "Energy harvesting and battery-free IoT"
+name: &name "Yaohua Feng"
+description: &description "Ambient intelligence, energy harvesting, and battery-free IoT"
 url: https://deatheragefabiolapatrick-netizen.github.io
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -24,13 +24,13 @@ repository: "deatheragefabiolapatrick-netizen/deatheragefabiolapatrick-netizen.g
 author:
   # Biographic information
   avatar: 
-  name: "Research Portfolio"
+  name: "Yaohua Feng"
   pronouns         : # example: "she/her"  
-  bio: "Energy harvesting and battery-free sensing"
+  bio: "Ambient Intelligence | Battery-Free IoT"
   location: 
-  employer: 
+  employer: "ShanghaiTech University"
   uri              : # URL
-  email: 
+  email: "fengyh2025@shanghaitech.edu.cn"
 
   # Academic websites
   academia         : # URL
