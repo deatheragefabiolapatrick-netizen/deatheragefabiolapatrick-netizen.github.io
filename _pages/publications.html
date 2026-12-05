@@ -1,36 +1,20 @@
 ---
-layout: archive
+layout: single
 title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+<h2>2026</h2>
+<p><strong>System-level design of battery-free IoT devices powered by quasi-static toggling</strong><br>
+<strong>Yaohua Feng</strong>, Jintao Meng, Jiaqi Yao, Bao Zhao, and Junrui Liang.<br>
+<em>PowerMEMS+ 2026</em>, Shaoxing, China. (Accepted; bibliographic details pending final verification.)<br>
+<a href="https://metal.shanghaitech.edu.cn/publication.htm">Lab publication list</a></p>
+<p><strong>Continuous-beam model of a single-beam quasi-static-toggling electromagnetic energy harvester</strong><br>
+Jiaqi Yao, <strong>Yaohua Feng</strong>, and Junrui Liang.<br>
+<em>PowerMEMS+ 2026</em>, Shaoxing, China. (Accepted; bibliographic details pending final verification.)<br>
+<a href="https://metal.shanghaitech.edu.cn/publication.htm">Lab publication list</a></p>
+<p><strong>An energy harvesting floor tile with displacement amplification and mechanical energy storage mechanisms</strong><br>
+<strong>Yaohua Feng</strong> and Junrui Liang.<br>
+<em>SPIE SS/NDE 2026</em>, Proc. SPIE 13946, Vancouver, Canada.<br>
+<a href="https://metal.shanghaitech.edu.cn/publication/C87.pdf">PDF</a> | <a href="https://metal.shanghaitech.edu.cn/publication.htm">Lab publication list</a></p>
