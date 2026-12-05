@@ -45,11 +45,19 @@ My research focuses on the **design and optimization of ambient intelligence sys
 
 ## Course Projects
 
-### EE291E — Low-Power Internet of Things
+### EE291E(26Spring) — Low-Power Internet of Things
 
 **A Battery-free Thermoelectric Tag for Information Encoder and Temperature Difference Estimation via Intermittent Optical Blinking**  
 **Yaohua Feng** and Junrui Liang. *The 7th International Conference on Vibration and Energy Harvesting Applications (VEH 2026), Poster.*
 
 [Poster PDF]({{ '/files/VEH2026_Poster_fyh.pdf' | relative_url }})
+
+## Research Training
+
+### Research on Coordinated Motion of Dexterous Hands Based on Adaptive Fuzzy Control and Genetic Algorithm Optimization
+
+*November 2023 – March 2025*
+
+**Project Overview:** A coordinated motion control strategy for dexterous hands is proposed, employing an adaptive fuzzy PID controller and genetic algorithm optimization to achieve high-precision robotic grasping.
 
 </div>
