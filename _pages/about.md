@@ -9,10 +9,12 @@ redirect_from:
 ---
 
 <style>
-.academic-home{max-width:1080px;margin:48px auto;padding:0 28px;color:#253444;font-size:16px;line-height:1.65}.academic-home h1{font-size:2.45rem;margin:0 0 12px;color:#142638}.academic-home h2{font-size:1.55rem;margin:36px 0 15px;border-bottom:1px solid #e4e8eb;padding-bottom:8px}.academic-home h3{font-size:1.12rem;margin:18px 0 8px}.academic-home a{color:#32618a}.academic-home li{margin-bottom:18px}.academic-home p{margin:0 0 14px}.academic-intro{margin-bottom:32px}@media(max-width:600px){.academic-home{margin:24px auto;padding:0 18px}.academic-home h1{font-size:2rem}}
+.academic-home{max-width:1080px;margin:48px auto;padding:0 28px;color:#253444;font-size:16px;line-height:1.65}.academic-home h1{font-size:2.45rem;margin:0 0 12px;color:#142638}.academic-home h2{font-size:1.55rem;margin:36px 0 15px;border-bottom:1px solid #e4e8eb;padding-bottom:8px}.academic-home h3{font-size:1.12rem;margin:18px 0 8px}.academic-home a{color:#32618a}.academic-home li{margin-bottom:18px}.academic-home p{margin:0 0 14px}.academic-intro{margin-bottom:32px;display:flow-root}.academic-avatar{float:right;width:160px;height:160px;object-fit:cover;border-radius:50%;margin:0 0 18px 28px}@media(max-width:600px){.academic-avatar{width:96px;height:96px;margin-left:14px}}@media(max-width:600px){.academic-home{margin:24px auto;padding:0 18px}.academic-home h1{font-size:2rem}}
 </style>
 <div class="academic-home" markdown="1">
 <div class="academic-intro" markdown="1">
+<img class="academic-avatar" src="{{ '/images/image.png' | relative_url }}" alt="Yaohua Feng" />
+
 # Yaohua Feng
 
 Email: [fengyh2025@shanghaitech.edu.cn](mailto:fengyh2025@shanghaitech.edu.cn)
