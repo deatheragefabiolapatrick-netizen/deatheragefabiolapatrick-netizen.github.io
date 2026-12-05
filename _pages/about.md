@@ -1,17 +1,27 @@
 ---
 permalink: /
 title: "Yaohua Feng"
-author_profile: true
+layout: default
+author_profile: false
 redirect_from:
   - /about/
   - /about.html
 ---
+
+<style>
+.academic-home{max-width:1080px;margin:48px auto;padding:0 28px;color:#253444;font-size:16px;line-height:1.65}.academic-home h1{font-size:2.45rem;margin:0 0 12px;color:#142638}.academic-home h2{font-size:1.55rem;margin:36px 0 15px;border-bottom:1px solid #e4e8eb;padding-bottom:8px}.academic-home h3{font-size:1.12rem;margin:18px 0 8px}.academic-home a{color:#32618a}.academic-home li{margin-bottom:18px}.academic-home p{margin:0 0 14px}.academic-intro{margin-bottom:32px}@media(max-width:600px){.academic-home{margin:24px auto;padding:0 18px}.academic-home h1{font-size:2rem}}
+</style>
+<div class="academic-home" markdown="1">
+<div class="academic-intro" markdown="1">
+# Yaohua Feng
 
 Email: [fengyh2025@shanghaitech.edu.cn](mailto:fengyh2025@shanghaitech.edu.cn)
 
 I am a master's student at [ShanghaiTech University](https://www.shanghaitech.edu.cn/), working in the [Mechatronics and Energy Transformation Laboratory (METAL)](https://metal.shanghaitech.edu.cn/).
 
 My research focuses on the **design and optimization of ambient intelligence systems**. Specifically, I explore energy harvester design, hardware–software co-optimization for battery-free IoT and sensing systems, and intelligent processing of heterogeneous data, aiming to bridge the physical and digital worlds and enable ubiquitous intelligence.
+
+</div>
 
 ## Publications
 
@@ -38,6 +48,6 @@ My research focuses on the **design and optimization of ambient intelligence sys
 **A Battery-free Thermoelectric Tag for Information Encoder and Temperature Difference Estimation via Intermittent Optical Blinking**  
 **Yaohua Feng** and Junrui Liang. *VEH 2026 Poster.*
 
-A battery-free thermal monitoring system using thermoelectric energy harvesting and intermittent optical signaling for device identification and temperature difference estimation.
+[Poster / project page]({{ '/course-projects/' | relative_url }})
 
-[Project details]({{ '/course-projects/' | relative_url }})
+</div>
