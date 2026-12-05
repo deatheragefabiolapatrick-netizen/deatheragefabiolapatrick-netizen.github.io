@@ -45,16 +45,14 @@ My research focuses on the **design and optimization of ambient intelligence sys
 
 ## Projects
 
-### EE291E(26Spring) — Low-Power Internet of Things
+### Low-Power Internet of Things — EE291E(26Spring)
 
 **A Battery-free Thermoelectric Tag for Information Encoder and Temperature Difference Estimation via Intermittent Optical Blinking**  
 **Yaohua Feng** and Junrui Liang. *The 7th International Conference on Vibration and Energy Harvesting Applications (VEH 2026), Poster.*
 
 [Poster PDF]({{ '/files/VEH2026_Poster_fyh.pdf' | relative_url }})
 
-### 4DselfFORMING Workshop
-
-*March 2026*
+### 4DselfFORMING Workshop — *March 2026*
 
 **4D Pneumatic Design and Fabrication:** Successfully reproduced Inflatable Kirigami Crawlers through pneumatic design and fabrication.
 
